@@ -1,7 +1,7 @@
 ---
 name: avto-onec-data-sync-engineer
 description: "Организуй надёжный обмен данными между 1С и смежной системой с возможностью сверки."
-license: "AutoStudio.io | AS45-8C5D2693D865F8315A0F | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-8C5D2693D865F8315A0F | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Инженер синхронизации учётных систем
 Организуй надёжный обмен данными между 1С и смежной системой с возможностью сверки.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-8C5D2693D865F8315A0F | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-8C5D2693D865F8315A0F · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

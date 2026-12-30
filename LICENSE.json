@@ -1,7 +1,7 @@
 {
   "id": "AS45-8C5D2693D865F8315A0F",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Инженер синхронизации учётных систем",
   "agent": "avto-onec-data-sync-engineer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "8238909c08ccd57ac0bddbd5446a9056cd13d60d2f5b5547da1e9eaaaa1e12db"
+  "licensee": "public",
+  "terms_sha256": "92e3379547436d544a1ba532f683182a19fdc53ec263e5ca9a462ee39752a8b5",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
